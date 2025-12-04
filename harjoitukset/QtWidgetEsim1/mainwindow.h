@@ -1,7 +1,10 @@
 #ifndef MAINWINDOW_H
 #define MAINWINDOW_H
 
+#include "page2.h"
+
 #include <QMainWindow>
+#include <ui_page2.h>
 
 QT_BEGIN_NAMESPACE
 namespace Ui {
@@ -20,8 +23,13 @@ public:
 private slots:
     void on_btnTest1_clicked();
     void btnTest2_clicked();
+    void openPage2();
+    void showNameFromPage2();
+
 
 private:
     Ui::MainWindow *ui;
+    QString name;
+    Page2 *objectPage2;
 };
 #endif // MAINWINDOW_H

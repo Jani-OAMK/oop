@@ -1,0 +1,5 @@
+QPushButton{
+    background-color:lightgreen;
+    min-width:100px;
+
+}
